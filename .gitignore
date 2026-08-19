@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local config
+.env
+
+# Downloaded model weights
+.models/
+
+# demucs output cache
+.separated/
+
+# Generated outputs
+samples/
+*.html
+
+# Dataset-specific reference data
+data/
